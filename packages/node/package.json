@@ -1,0 +1,10 @@
+{
+  "name": "portalmenu",
+  "version": "0.1.0",
+  "description": "Embeddable menu for PortalHub (HTML/JS/Node)",
+  "main": "index.js",
+  "files": ["index.js", "portalmenu.js", "README.md"],
+  "license": "MIT",
+  "keywords": ["portalhub", "menu", "widget", "dashboard"],
+  "author": "Tom Sapletta <tom@sapletta.com>"
+}

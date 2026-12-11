@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "portalmenu"
+version = "0.1.0"
+description = "Embeddable menu for PortalHub: HTML, JS, Node, Python and PHP"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Tom Sapletta", email = "tom@sapletta.com"}]
+keywords = ["portalhub", "menu", "dashboard", "widget", "vms"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Web Environment",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: JavaScript",
+  "Programming Language :: PHP",
+  "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = []
+[project.scripts]
+portalmenu = "portalmenu.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+portalmenu = ["assets/*.js"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,8 @@
+{
+  "name": "semcod/portalmenu",
+  "description": "Embeddable menu for PortalHub (PHP)",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {"psr-4": {"Semcod\\PortalMenu\\": "src/"}},
+  "require": {"php": ">=8.1"}
+}
