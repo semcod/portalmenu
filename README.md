@@ -23,7 +23,7 @@ renders a floating button/drawer or an inline list.
 ## Quick start (HTML)
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.0/portalmenu.js"
+<script src="https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.1/portalmenu.js"
         data-portalmenu-hub="http://192.168.188.212:18880" defer></script>
 ```
 
