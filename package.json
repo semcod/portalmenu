@@ -4,7 +4,7 @@
   "scripts": {
     "test": "npm test --prefix packages/node"
   },
-  "version": "0.1.5",
+  "version": "0.1.6",
   "author": {
     "name": "Tom Sapletta",
     "email": "tom@sapletta.com"
