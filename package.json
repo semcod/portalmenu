@@ -1,0 +1,5 @@
+{
+  "name": "portalmenu-monorepo",
+  "private": true,
+  "scripts": { "test": "npm test --prefix packages/node" }
+}
