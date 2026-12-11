@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "portalmenu"
-version = "0.1.4"
+version = "0.1.5"
 description = "Embeddable menu for PortalHub: HTML, JS, Node, Python and PHP"
 readme = "README.md"
 license = "Apache-2.0"

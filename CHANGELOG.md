@@ -10,6 +10,11 @@
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-11
+
+### Docs
+- Update README.md
+
 ## [0.1.4] - 2026-12-11
 
 ### Docs
