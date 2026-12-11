@@ -1,6 +1,6 @@
 {
   "name": "portalmenu",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Embeddable menu for PortalHub (HTML/JS/Node)",
   "main": "index.js",
   "files": [

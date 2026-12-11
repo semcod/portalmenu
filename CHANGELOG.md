@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.2] - 2026-12-11
+
+- Widget reads the standard portal menu path with compatibility fallback; CLI version fixed.
+
 ## [Unreleased]
 
 ## [0.1.1] - 2026-12-11
