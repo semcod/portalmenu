@@ -13,7 +13,7 @@ from . import asset_path, inject_html, snippet
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="portalmenu")
-    parser.add_argument("--version", action="version", version="portalmenu 0.1.3")
+    parser.add_argument("--version", action="version", version=f"portalmenu {_package_version}")
     sub = parser.add_subparsers(dest="command")
     one = sub.add_parser("snippet", help="print one script tag")
     one.add_argument("--hub", required=True)
