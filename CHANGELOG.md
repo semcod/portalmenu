@@ -10,6 +10,14 @@
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-11
+
+### Docs
+- Update README.md
+
+### Other
+- Update uv.lock
+
 ## [0.1.2] - 2026-12-11
 
 ### Docs

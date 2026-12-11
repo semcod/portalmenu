@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-__version__ = "0.1.3"
+__version__ = "0.1.4"
 CDN = "https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.2/portalmenu.js"
 
 
