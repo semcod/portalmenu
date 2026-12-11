@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.3] - 2026-12-11
+
+- Default widget CDN points at the v0.1.2 asset tag.
+
 ## [0.1.2] - 2026-12-11
 
 - Widget reads the standard portal menu path with compatibility fallback; CLI version fixed.

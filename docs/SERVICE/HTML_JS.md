@@ -26,7 +26,7 @@ Any existing HTML or JS project can add one script tag and render a menu of all 
 ## Zakres i rozwiązanie
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.1/portalmenu.js"
+<script src="https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.2/portalmenu.js"
         data-portalmenu-hub="http://192.168.188.212:18880"
         data-position="bottom-right" data-theme="dark" data-title="Portale"
         data-kinds="ui,api" defer></script>

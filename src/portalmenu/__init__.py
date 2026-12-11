@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-__version__ = "0.1.2"
-CDN = "https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.1/portalmenu.js"
+__version__ = "0.1.3"
+CDN = "https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.2/portalmenu.js"
 
 
 def asset_path() -> Path:
