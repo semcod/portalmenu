@@ -248,10 +248,14 @@ strategies:
     test: npm test
     build: npm run build
     publish: npm publish
-    publish_enabled: true
+    publish_enabled: false
     dependencies:
       file: package-lock.json
       lock: npm install
+  php:
+    publish_enabled: false
+  composer:
+    publish_enabled: false
   rust:
     test: cargo test
     build: cargo build --release
@@ -273,7 +277,7 @@ hooks:
   pre_push: ''
   post_push: ''
 advanced:
-  auto_update_config: true
+  auto_update_config: false
   performance:
     max_files: 50
     timeout_test: 300
@@ -489,6 +493,10 @@ code_parsers:
     - /*
     - '*/'
     entity_pattern: (?:function|class|const|interface|type)\s+(\w+)
+  php:
+    publish_enabled: false
+  composer:
+    publish_enabled: false
   rust:
     extract:
     - 'fn '
