@@ -1,5 +1,12 @@
 {
   "name": "portalmenu-monorepo",
   "private": true,
-  "scripts": { "test": "npm test --prefix packages/node" }
+  "scripts": {
+    "test": "npm test --prefix packages/node"
+  },
+  "version": "0.1.1",
+  "author": {
+    "name": "Tom Sapletta",
+    "email": "tom@sapletta.com"
+  }
 }

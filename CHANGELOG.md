@@ -1,5 +1,19 @@
 # Changelog
 
+## [Unreleased]
+
+## [0.1.1] - 2026-12-11
+
+### Docs
+- Update README.md
+
+### Test
+- Update test/portalmenu-monorepo.test.js
+
+### Other
+- Update package-lock.json
+
+
 ## [0.1.0] - 2026-12-11
 
 - Initial release: `<portal-menu>` web component, Python package/CLI/middleware,
