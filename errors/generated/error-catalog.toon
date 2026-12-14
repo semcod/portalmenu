@@ -1,0 +1,4 @@
+# wellmanifest.registry/toon@1 projection=ERROR_CATALOG_V1 schema=wellmanifest.poa/registry/v1
+entries[2]{id,uri,source_kind,effects}:
+  PORTALMENU-HUB-001,poa-process://PORTALMENU-HUB-001,poa-process,read
+  PORTALMENU-INJECT-001,poa-process://PORTALMENU-INJECT-001,poa-process,read

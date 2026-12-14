@@ -1,0 +1,38 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:d06e0bf7c280a6625f0b82eccbb43af47bd78bc3b0dbb94f984f4c2d522a92b5",
+      "effects": [
+        "read"
+      ],
+      "id": "PORTALMENU-HUB-001",
+      "scheme": "poa-process",
+      "source_id": "ERROR_CODES",
+      "source_kind": "poa-process",
+      "source_path": "errors/catalog.v1.json",
+      "uri": "poa-process://PORTALMENU-HUB-001"
+    },
+    {
+      "content_sha256": "sha256:d06e0bf7c280a6625f0b82eccbb43af47bd78bc3b0dbb94f984f4c2d522a92b5",
+      "effects": [
+        "read"
+      ],
+      "id": "PORTALMENU-INJECT-001",
+      "scheme": "poa-process",
+      "source_id": "ERROR_CODES",
+      "source_kind": "poa-process",
+      "source_path": "errors/catalog.v1.json",
+      "uri": "poa-process://PORTALMENU-INJECT-001"
+    }
+  ],
+  "entry_count": 2,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "ERROR_CATALOG_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "errors/catalog.registry.policy",
+  "spec_sha256": "sha256:b385415b73dff995b9c1542417be7702e76dab85d0505f34423e9723f30d8f85",
+  "target_schema": "wellmanifest.poa/registry/v1",
+  "ttl": null
+}
