@@ -13,22 +13,21 @@ Generated on 2026-12-11 using [openrouter/qwen/qwen3-coder-next](https://openrou
 
 ---
 
-Embeddable menu for **PortalHub**: add it as a dependency to any HTML, JavaScript,
-Node.js, Python or PHP app and render a menu of the other portals, with VMs and
-host health, without building your own navigation.
-
-The widget fetches `GET <hub>/api/menu` (CORS, read-only) from PortalHub and
-renders a floating button/drawer or an inline list.
+Embed the shared **PersonAuth** portal menu in HTML, JavaScript, Node.js, Python
+or PHP. The same ordered links appear in the floating drawer, inline list and
+header. The widget reads the public menu without sending credentials.
 
 ## Quick start (HTML)
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.2/portalmenu.js"
-        data-portalmenu-hub="http://192.168.188.212:18880" defer></script>
+<script src="https://cdn.jsdelivr.net/gh/semcod/portalmenu@d49223130ed9d5654fb084e72eeecbc2fea0efae/portalmenu.js"
+        data-portalmenu defer></script>
 ```
 
-Options: `data-position` (`bottom-right`), `data-theme` (`dark`), `data-title`,
-`data-inline="1"`, `data-kinds="ui,api,ctl"`.
+Set `data-inline="1"` to show the menu in the page or add
+`data-layout="header"` for a horizontal header. Use `data-title` to change the
+navigation label. If your site uses a Content Security Policy, allow
+`cdn.jsdelivr.net` for the script and `https://personauth.com` for connections.
 
 ## Python
 
@@ -59,7 +58,7 @@ app = PortalMenuASGIMiddleware(app, "http://192.168.188.212:18880")
 ## Node.js
 
 ```bash
-npm install portalmenu axios?  # package is dependency-free
+npm install portalmenu
 ```
 
 ```js
@@ -74,14 +73,13 @@ use Semcod\PortalMenu\PortalMenu;
 echo PortalMenu::inject($html, 'http://192.168.188.212:18880');
 ```
 
-## How it works
+## Menu source
 
-1. PortalHub discovers local portals and exposes `GET /api/menu` with CORS.
-2. `portalmenu.js` picks a reachable URL (localhost vs LAN) for each portal.
-3. The menu groups UI/API/control entries and shows VM count and host health.
-
-Security: `/api/menu` is read-only; control actions stay in PortalHub and are
-loopback/token gated. The widget never sends credentials.
+The widget uses [PersonAuth's public portal menu](https://personauth.com/api/v1/portal/menu),
+which follows `wellmanifest.portal/menu/v1`. Existing integrations using
+`data-portalmenu-hub` can keep that attribute and update the script URL to the
+revision shown above. PortalHub exposes its local service inventory separately
+at `GET /api/menu`.
 
 ## Development
 
