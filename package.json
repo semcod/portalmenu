@@ -2,11 +2,17 @@
   "name": "portalmenu-monorepo",
   "private": true,
   "scripts": {
-    "test": "npm test --prefix packages/node"
+    "test": "npm test --prefix packages/node",
+    "prepare": "bash ./scripts/install-agent-hosts.sh"
   },
   "version": "0.1.7",
   "author": {
     "name": "Tom Sapletta",
     "email": "tom@sapletta.com"
+  },
+  "wellmanifest": {
+    "standard": "0.20.176",
+    "revision": "fbb3607dee7f8048f9b960e6d38a3d64dfb49949",
+    "gate": "project/governance-check.sh"
   }
 }
