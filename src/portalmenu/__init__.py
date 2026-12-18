@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from importlib.metadata import PackageNotFoundError, version
+from html import escape
 from pathlib import Path
 
 try:
@@ -19,7 +20,9 @@ def asset_path() -> Path:
 
 def snippet(hub: str, *, src: str = CDN, position: str = "bottom-right",
             theme: str = "dark", title: str = "Portale", inline: bool = False,
-            kinds: str | None = None) -> str:
+            kinds: str | None = None, menu_path: str | None = None) -> str:
+    if menu_path is not None and src == CDN:
+        src = "/portalmenu.js"
     attrs = [
         f'src="{src}"',
         f'data-portalmenu-hub="{hub}"',
@@ -31,6 +34,8 @@ def snippet(hub: str, *, src: str = CDN, position: str = "bottom-right",
         attrs.append('data-inline="1"')
     if kinds:
         attrs.append(f'data-kinds="{kinds}"')
+    if menu_path is not None:
+        attrs.append(f'data-menu-path="{escape(menu_path, quote=True)}"')
     return "<script " + " ".join(attrs) + " defer></script>"
 
 
