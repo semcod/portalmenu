@@ -20,6 +20,7 @@ def main(argv: list[str] | None = None) -> int:
     one = sub.add_parser("snippet", help="print one script tag")
     one.add_argument("--hub", required=True)
     one.add_argument("--src")
+    one.add_argument("--menu-path", help="same-origin public menu path")
     one.add_argument("--position", default="bottom-right")
     one.add_argument("--theme", default="dark")
     one.add_argument("--title", default="Portale")
@@ -27,6 +28,8 @@ def main(argv: list[str] | None = None) -> int:
     inj = sub.add_parser("inject", help="inject the tag into an HTML file")
     inj.add_argument("file", type=Path)
     inj.add_argument("--hub", required=True)
+    inj.add_argument("--src")
+    inj.add_argument("--menu-path", help="same-origin public menu path")
     inj.add_argument("--write", action="store_true")
     srv = sub.add_parser("serve", help="serve the bundled widget and a demo page")
     srv.add_argument("--host", default="127.0.0.1")
@@ -38,11 +41,12 @@ def main(argv: list[str] | None = None) -> int:
         kwargs = {k: getattr(args, k) for k in ("position", "theme", "title")}
         if args.src:
             kwargs["src"] = args.src
-        print(snippet(args.hub, inline=args.inline, **kwargs))
+        print(snippet(args.hub, inline=args.inline, menu_path=args.menu_path, **kwargs))
         return 0
     if args.command == "inject":
         html = args.file.read_text(encoding="utf-8")
-        out = inject_html(html, args.hub)
+        options = {"src": args.src} if args.src else {}
+        out = inject_html(html, args.hub, menu_path=args.menu_path, **options)
         if args.write:
             args.file.write_text(out, encoding="utf-8")
         else:

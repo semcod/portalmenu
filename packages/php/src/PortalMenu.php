@@ -9,8 +9,9 @@ final class PortalMenu
 
     public static function snippet(string $hub, array $options = []): string
     {
+        $menuPath = $options['menuPath'] ?? null;
         $attrs = [
-            'src="' . htmlspecialchars($options['src'] ?? self::CDN, ENT_QUOTES) . '"',
+            'src="' . htmlspecialchars($options['src'] ?? ($menuPath === null ? self::CDN : '/portalmenu.js'), ENT_QUOTES) . '"',
             'data-portalmenu-hub="' . htmlspecialchars($hub, ENT_QUOTES) . '"',
             'data-position="' . htmlspecialchars($options['position'] ?? 'bottom-right', ENT_QUOTES) . '"',
             'data-theme="' . htmlspecialchars($options['theme'] ?? 'dark', ENT_QUOTES) . '"',
@@ -18,6 +19,9 @@ final class PortalMenu
         ];
         if (!empty($options['inline'])) {
             $attrs[] = 'data-inline="1"';
+        }
+        if ($menuPath !== null) {
+            $attrs[] = 'data-menu-path="' . htmlspecialchars($menuPath, ENT_QUOTES) . '"';
         }
         return '<script ' . implode(' ', $attrs) . ' defer></script>';
     }

@@ -15,3 +15,9 @@ test('default embed uses an immutable PortalMenu revision and preserves source o
   assert.ok(snippet('https://hub.example').includes(`src="${DEFAULT_SRC}"`));
   assert.ok(snippet('https://hub.example', { src: '/local.js' }).includes('src="/local.js"'));
 });
+
+test('a same-origin menu path uses the local asset by default', () => {
+  const tag = snippet('https://hub.example', { menuPath: '/menu?q="a"&page=1' });
+  assert.ok(tag.includes('src="/portalmenu.js"'));
+  assert.ok(tag.includes('data-menu-path="/menu?q=&quot;a&quot;&amp;page=1"'));
+});

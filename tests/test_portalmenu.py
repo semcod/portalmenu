@@ -31,6 +31,13 @@ def test_inject_before_body():
     assert out.index("data-portalmenu-hub") < out.index("</body>")
 
 
+def test_same_origin_snippet_defaults_to_the_local_asset():
+    tag = snippet("https://hub.example", menu_path='/menu?title="hello"&page=1')
+    assert 'src="/portalmenu.js"' in tag
+    assert 'data-menu-path="/menu?title=&quot;hello&quot;&amp;page=1"' in tag
+    assert 'src="/widget.js"' in snippet("https://hub.example", src="/widget.js", menu_path="/menu")
+
+
 def test_wsgi_middleware_injects_html():
     def app(environ, start_response):
         start_response("200 OK", [("Content-Type", "text/html; charset=utf-8")])
