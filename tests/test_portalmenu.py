@@ -11,6 +11,14 @@ def test_asset_exists():
     assert "portal-menu" in asset_path().read_text(encoding="utf-8")
 
 
+def test_all_distributions_ship_the_same_personauth_widget():
+    root = Path(__file__).resolve().parents[1]
+    asset = asset_path().read_bytes()
+    assert asset == (root / "portalmenu.js").read_bytes()
+    assert asset == (root / "packages/node/portalmenu.js").read_bytes()
+    assert b"https://personauth.com/api/v1/portal/menu" in asset
+
+
 def test_snippet_has_hub_and_attributes():
     tag = snippet("http://192.168.188.212:18880", inline=True)
     assert 'data-portalmenu-hub="http://192.168.188.212:18880"' in tag
