@@ -5,7 +5,7 @@ namespace Semcod\PortalMenu;
 
 final class PortalMenu
 {
-    public const CDN = 'https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.2/portalmenu.js';
+    public const CDN = 'https://cdn.jsdelivr.net/gh/semcod/portalmenu@d49223130ed9d5654fb084e72eeecbc2fea0efae/portalmenu.js';
 
     public static function snippet(string $hub, array $options = []): string
     {

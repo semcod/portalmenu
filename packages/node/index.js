@@ -1,5 +1,5 @@
 'use strict';
-const DEFAULT_SRC = 'https://cdn.jsdelivr.net/gh/semcod/portalmenu@v0.1.2/portalmenu.js';
+const DEFAULT_SRC = 'https://cdn.jsdelivr.net/gh/semcod/portalmenu@d49223130ed9d5654fb084e72eeecbc2fea0efae/portalmenu.js';
 
 function snippet(hub, options = {}) {
   const src = options.src || DEFAULT_SRC;
